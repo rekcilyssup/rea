@@ -1,5 +1,4 @@
 {
-  "src/application/decompileDirectory/exportTree.ts": 1,
   "src/application/environment/environmentExport.ts": 1,
   "src/application/environment/environmentState.ts": 1,
   "src/application/environment/environmentStateAnswer.ts": 1,

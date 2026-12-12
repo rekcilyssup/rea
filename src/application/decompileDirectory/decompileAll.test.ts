@@ -2064,6 +2064,11 @@ describe("decompile_all output directory lease", () => {
       expect(refused.error).toMatchObject({
         resource: "capacity",
         retryable: true,
+        recovery: {
+          measuredExhaustion: true,
+          remediationAction:
+            "Wait for the other decompile_all run on this output directory to finish, then retry with resume.",
+        },
         reportedLimits: { holder_process_id: process.pid },
       });
       expect(of(competing.calls, "procedure_pseudo_code")).toHaveLength(0);
